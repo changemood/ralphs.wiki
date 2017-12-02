@@ -1,1 +1,1 @@
-![potala](https://github.com/changemood/Ralph/wiki/images/potala.JPG)
+![potala](https://github.com/changemood/Ralph/wiki/images/potala.jpg)
