@@ -1,5 +1,6 @@
 ## Ralphとは
-https://github.com/changemood/Ralph/wiki/images/ralph.svg
+https://github.com/changemood/Ralph/wiki/images/ralphs.svg
+
 門限19時
 
 
