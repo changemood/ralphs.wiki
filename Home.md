@@ -1,7 +1,7 @@
 ## Ralphとは
 門限19時
 https://github.com/changemood/Ralph/wiki/images/sample.jpg
-<img alt = https://github.com/changemood/Ralph/wiki/images/sample.jpg>
+![hoge](https://github.com/changemood/Ralph/wiki/images/sample.jpg)
 
 
 
