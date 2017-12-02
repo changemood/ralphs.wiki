@@ -1,6 +1,6 @@
 ## Ralphとは
 門限19時
-![hoge](https://github.com/changemood/Ralph/wiki/images/sample.jpg)
+![hoge](https://github.com/changemood/Ralph/wiki/images/ralphs.JPG)
 
 
 
