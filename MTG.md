@@ -1,1 +1,1 @@
-hoge
+[Kickoff MTG](https://github.com/changemood/Ralphs/wiki/20171203_kickoff_mtg)
