@@ -1,6 +1,8 @@
 ## Ralphsとは
 門限19時
-![hoge](https://github.com/changemood/Ralph/wiki/images/ralphs.JPG)
+
+俺らのスタートアップはここから始まった！
+![ralphs](https://github.com/changemood/Ralph/wiki/images/ralphs.JPG)
 
 
 
