@@ -3,6 +3,12 @@
 * 
 
 ## フラグメントとフレーム
+### 単位フラグメント
+### フレーム
+### フラグメントの入れ替え
+フラグメントをフレームにはめて、新たなフラグメントを作る。
+
+フレームにはいくつかの基本的な論理構造を提供する。
 ![frames](https://github.com/changemood/Ralph/wiki/images/sketchs/frames.jpg)
 
 ![fragments_and_frame](https://github.com/changemood/Ralph/wiki/images/sketchs/fragments_and_frame_1.jpg)
