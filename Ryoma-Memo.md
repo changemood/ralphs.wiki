@@ -73,3 +73,7 @@ itemizationやenumarationはそれぞれ、そのタイトルの構成要素で�
 親子関係というのは、（単位）フラグメント間には成立しない。それは結局、ある集合が他の集合を包含することに他ならない
 
 フラグメントが、文の形で表されると限らない。単語もありうる。たとえば、「toeicでよく出る単語」みたいな集合を考えると、その元は単語。
+
+本の章立ては、他でもなく、components, ingredientsである
+
+"learning english" consists of "writing", "speaking",... and ...
