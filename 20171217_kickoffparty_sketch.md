@@ -67,6 +67,9 @@
 
 
 ## 競合との比較
-### Evernote
-### WorkFlowy
 
+### Evernote
+* 省略
+
+### WorkFlowy
+* https://workflowy.com/
