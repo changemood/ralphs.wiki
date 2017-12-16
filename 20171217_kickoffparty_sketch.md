@@ -69,7 +69,7 @@
 ## 競合との比較
 
 ### Evernote
-* 省略
+* https://evernote.com/intl/jp
 
 ### WorkFlowy
 * https://workflowy.com/
