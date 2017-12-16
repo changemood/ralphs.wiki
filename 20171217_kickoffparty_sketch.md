@@ -44,10 +44,15 @@
 * bodyの形式は文字列。
 * ある知識体系の末端にあるものであり、それ以上分割することはできない。
 
+![unit_card](https://github.com/changemood/Ralphs/wiki/images/unit_card.jpg)
+![unit_card](images/unit_card.jpg)
+
 ### 2.3. Frame Card
 * 他のCardを整理する"枠"のようなもの。
 * bodyの形式は、0個以上のCard。文字列をbodyとして持つことはできない。
 * Frame Cardのbodyに対してユーザがもつ裁量は、「どのCardを保持するか」と「どの順番で保持するか」の2つのみ。
+
+![frame_card](https://github.com/changemood/Ralph/wiki/images/frame_card.jpg)
 
 ### 2.4. 流れ
 1. Unit Cardを作る。あるいはFrame Cardを作る（枠だけ準備するイメージ）。
@@ -71,6 +76,7 @@
     * 直感的な操作でCardの編集を行えるようにすること
     * 視覚的にCardの階層を把握させること
 
+![ui](https://github.com/changemood/Ralph/wiki/images/ui.jpg)
 
 ## 4. 競合との比較
 
