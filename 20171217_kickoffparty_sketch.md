@@ -44,7 +44,8 @@
 * bodyの形式は文字列。
 * ある知識体系の末端にあるものであり、それ以上分割することはできない。
 
-![unit_card](https://github.com/changemood/Ralph/wiki/images/unit_card.jpg)
+![unit_card](https://github.com/changemood/Ralphs/wiki/images/unit_card.jpg)
+![unit_card](images/unit_card.jpg)
 
 ### 2.3. Frame Card
 * 他のCardを整理する"枠"のようなもの。
