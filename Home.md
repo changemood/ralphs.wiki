@@ -8,7 +8,6 @@
 
 
 ## MTG議事メモ
-[MTG](https://github.com/changemood/Ralphs/wiki/MTG)
-
-
+[Kickoff MTG](https://github.com/changemood/Ralphs/wiki/20171203_kickoff_mtg)
+[Kickoff Party MTG](https://github.com/changemood/Ralphs/wiki/20171217_議事メモ)
 
