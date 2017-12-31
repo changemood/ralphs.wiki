@@ -10,7 +10,7 @@
 
 [モデル　ver.0.1](https://github.com/changemood/Ralphs/wiki/20171217_sketch_1)
 
-[モデル　ver.0.2](https://github.com/changemood/Ralphs/wiki/201712xx_sketch_2)
+[モデル　ver.0.2](https://github.com/changemood/Ralphs/wiki/20171231_sketch_2)
 
 ### Spaced repetition
 
