@@ -22,7 +22,7 @@
 
 ### 画面定義書
 
-[モデル　ver.0.1](https://github.com/changemood/Ralphs/wiki/screen_definition)
+[画面定義書　ver.0.1](https://github.com/changemood/Ralphs/wiki/screen_definition)
 
 ## MTG議事メモ
 
