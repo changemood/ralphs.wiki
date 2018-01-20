@@ -10,16 +10,11 @@ TODO
 
 最低限必要な要素は以下表の通り。
 
-| モデル名 | 用途 |
+| モデル | 用途 |
 |:---:|:---|
 |Board |Cardの配置や他のCardとの関係を視覚的に表現する。橋渡しもこの画面で行う。 |
 |Stack |最上位Cardの一覧を表示する。あるCardをクリックすると、Board上のそのCardの場所に移動する。 |
 |編集画面 |ある1枚のCardのtitleまたはbodyの編集を行う。 |
-
-* 最上位カードの一覧
-* 橋渡しや移動を行うためのスペース("Space", "Board"とか)
-* カードの編集画面
-だと考えている。
 
 ### カード作成
 
@@ -33,6 +28,17 @@ TODO
 
 <img src="https://github.com/changemood/Ralphs/wiki/images/screen_definition_2_edit.png" width="1500px">
 
+* あるCardをクリックすると出現する画面で、titleおよびbodyを編集する
+* 最上部にあるのは作成日時・更新日時などのヘッダ情報
+* Board上では編集中のCardを明示でしたい（図中では太枠になっている）
+
 ### カードとカードの橋渡し
 
 <img src="https://github.com/changemood/Ralphs/wiki/images/screen_definition_3_bridge.png" width="1500px">
+
+* Board上で、Cardの下辺中央（ないし右辺中央）付近にカーソルを持ってくると、「親ノード」を表す円が出現する
+* ここからドラッグすることによりBridgeが伸びて、付近のCardの上辺中央（ないし左辺中央）に「子ノード」を表す円が出現
+* 橋渡しが完了すると、Stackから独立していた子Cardが消える
+* ノードをいけてるアイコンにしたい
+
+
