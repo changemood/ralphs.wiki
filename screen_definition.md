@@ -57,7 +57,7 @@ A programming language is a formal language that specifies a set of instructions
   Python is an interpreted high-level programming language for general-purpose programming. 
   
     1.1.1. NumPy
-  NumPy is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays. 
+    NumPy is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays. 
   
   1.2. Ruby
   Ruby is a dynamic, reflective, object-oriented, general-purpose programming language. 
