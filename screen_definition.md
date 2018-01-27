@@ -20,6 +20,10 @@ TODO
 |Stack |最上位Cardの一覧を表示する。あるCardをクリックすると、Board上のそのCardの場所に移動する。 1枚のBoard上でCardが乱立すると、画面上に収まりきらず、編集したいCardにたどり着くのが面倒になるため。ナビゲーター。|
 |編集画面 |ある1枚のCardのtitleまたはbodyの編集を行う。 |
 
+### ボード一覧
+
+<img src="https://github.com/changemood/Ralphs/wiki/images/screen_definition_0_list_boards.png" width="1500px">
+
 ### カード作成
 
 <img src="https://github.com/changemood/Ralphs/wiki/images/screen_definition_1_create_card.png" width="1500px">
