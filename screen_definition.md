@@ -48,6 +48,7 @@ TODO
 
 * 最もportableな記録形式は、やはりテキスト形式
 * 最上位の（親）Cardを1つ選択し、本アプリの階層関係にしたがってテキスト形式で出力する機能
+* 図例の場合、以下のテキストファイルを出力する（番号の振り方等は設定できたり）
 
 <img src="https://github.com/changemood/Ralphs/wiki/images/screen_definition_4_to_text.png" width="1500px">
 
