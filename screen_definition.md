@@ -48,3 +48,17 @@ TODO
 
 * 最もportableな記録形式は、やはりテキスト形式
 * 最上位の（親）Cardを1つ選択し、本アプリの階層関係にしたがってテキスト形式で出力する機能
+
+```
+1. Programming languages
+A programming language is a formal language that specifies a set of instructions that can be used to produce various kinds of output.
+
+  1.1. Python
+  Python is an interpreted high-level programming language for general-purpose programming. 
+  
+    1.1.1. NumPy
+  NumPy is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays. 
+  
+  1.2. Ruby
+  Ruby is a dynamic, reflective, object-oriented, general-purpose programming language. 
+```
