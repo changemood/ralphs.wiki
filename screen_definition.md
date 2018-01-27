@@ -65,3 +65,11 @@ A programming language is a formal language that specifies a set of instructions
   1.2. Ruby
   Ruby is a dynamic, reflective, object-oriented, general-purpose programming language. 
 ```
+
+### フラッシュカード
+
+* Board内のCardでフラッシュカード学習ができる
+* 学習を意図しないBoardでもこの機能が使えてしまうことに若干の違和感がある
+* 理想的には、学習を意図したBoardでのみこの機能を使えるようにしたい。
+
+
