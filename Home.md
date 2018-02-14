@@ -14,7 +14,7 @@
 [モデル　ver.0.2](https://github.com/changemood/Ralphs/wiki/20171231_sketch_2)
 
 ### Spaced repetition
-
+[SR　ver.0.1](https://github.com/changemood/ralphs/wiki/20180215_Spaced_Repetition)
 
 ## 開発
 
