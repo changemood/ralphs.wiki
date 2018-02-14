@@ -9,7 +9,7 @@
 無料フラッシュカード学習アプリ(desktop, mobile, web)
 - Wanikani: [https://www.wanikani.com/](https://www.wanikani.com/)  
 日本語学習サービス
-- Eidetic: [http://www.eideticapp.com/](http://www.eideticapp.com/)
+- Eidetic: [http://www.eideticapp.com/](http://www.eideticapp.com/)　← コレはみて欲しい
   - 数種類(word（iphoneの辞書に接続）, note(titleとbodyで構成) etc...)のフォーマットに対応したSpaced Repetition mobile app  
   - テスト機能によって、spaced repetitionを実現
   - 無料版の場合は、1 testのみ保存可能。 有料版は600円課金の一回払い
@@ -28,7 +28,7 @@
 - space repetition(SR) master  
 反復学習の間隔を管理
 こちら側で、決めたものの中から選んでもらう。or ユーザーがカスタムできるようにしてもいいかも？  
-  - **has_many** sr_event
+  - **has_many sr_event**
   - id: int(or stinrg)
   - space(時間): int
 - SR event  
