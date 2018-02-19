@@ -46,6 +46,6 @@
   - last_review_at: timestamp
 
 - card  
-**belongs_to sr_master**
+**belongs_to sr_master**  
 **has_many sr_event**
 
