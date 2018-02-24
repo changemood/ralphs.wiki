@@ -26,6 +26,7 @@
 ---
 ### テーブル案
 - space repetition(SR) master  
+**masterで管理しなくてもいい気がしたので、一回消します(代わりにsr_eventで管理)**  
 反復学習の間隔を管理
 こちら側で、決めたものの中から選んでもらう。or ユーザーがカスタムできるようにしてもいいかも？  
   - **has_many sr_events**
@@ -39,6 +40,7 @@
   - **belongs_to card**
   - **belongs_to sr_master**
   - id: int(or stinrg)
+  - interval: int
   - card_id: int(or stinrg)
   - sr_id: int(or stinrg)
   - review_count: int
