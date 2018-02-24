@@ -26,7 +26,7 @@
 ---
 ### テーブル案
 - space repetition(SR) master  
-**masterで管理しなくてもいい気がしたので、一回消します(代わりにsr_eventで管理)**  
+**[WARNING]masterで管理しなくてもいい気がしたので、一回消します(代わりにsr_eventで管理)**  
 反復学習の間隔を管理
 こちら側で、決めたものの中から選んでもらう。or ユーザーがカスタムできるようにしてもいいかも？  
   - **has_many sr_events**
@@ -37,10 +37,9 @@
 反復学習の記録を管理  
 ユーザーがレビュー（next_review_at後に対象カードを開く）するたびに、レコードを追加　→ 実際にユーザーがどのくらいレビューのペースを維持しているかの確認など、後々のSR機能向上のため、更新ではなく追加
   
-  - **belongs_to card**
-  - **belongs_to sr_master**
+  - **belongs_to card**  
   - id: int(or stinrg)
-  - interval: int
+  - **interval: int**(元々、masterで管理予定だったもの)
   - card_id: int(or stinrg)
   - sr_id: int(or stinrg)
   - review_count: int
@@ -48,6 +47,5 @@
   - last_review_at: timestamp
 
 - card  
-**belongs_to sr_master**  
 **has_many sr_event**
 
