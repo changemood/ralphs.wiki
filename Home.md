@@ -10,6 +10,8 @@
 
 - [Spaced Repetition構想](https://github.com/changemood/ralphs/wiki/Spaced-Repetition)
 
+- [マネタイズ構想](https://github.com/changemood/ralphs/wiki/%E3%83%9E%E3%83%8D%E3%82%BF%E3%82%A4%E3%82%BA%E6%A7%8B%E6%83%B3)
+
 ## 設計
 
 - [機能一覧](https://github.com/changemood/ralphs/wiki/%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7#1-%E3%83%A1%E3%82%A4%E3%83%B3%E6%A9%9F%E8%83%BD)
