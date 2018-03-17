@@ -8,6 +8,8 @@
 
 - [ノートアプリ構想（その2）](https://github.com/changemood/ralphs/wiki/%E3%83%8E%E3%83%BC%E3%83%88%E3%82%A2%E3%83%97%E3%83%AA%E6%A7%8B%E6%83%B3%EF%BC%88%E3%81%9D%E3%81%AE2%EF%BC%89)
 
+- [Spaced Repetition構想](https://github.com/changemood/ralphs/wiki/Spaced-Repetition)
+
 ## 設計
 
 - [機能一覧](https://github.com/changemood/ralphs/wiki/%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7#1-%E3%83%A1%E3%82%A4%E3%83%B3%E6%A9%9F%E8%83%BD)
