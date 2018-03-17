@@ -1,5 +1,7 @@
 # Ralphsプロジェクト
 
+本wikiには、**Ph.1**の**web版**に関して記入する。
+
 ## 構想
 
 - [ノートアプリ構想（その1）](https://github.com/changemood/ralphs/wiki/%E3%83%8E%E3%83%BC%E3%83%88%E3%82%A2%E3%83%97%E3%83%AA%E6%A7%8B%E6%83%B3%EF%BC%88%E3%81%9D%E3%81%AE1%EF%BC%89)
