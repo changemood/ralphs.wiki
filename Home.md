@@ -20,12 +20,6 @@
 
 - [開発ルール](https://github.com/changemood/ralphs/wiki/%E9%96%8B%E7%99%BA%E3%83%AB%E3%83%BC%E3%83%AB)
 
-## テスト
-
-## 運用
-
-## MTG
-
 
 
 
