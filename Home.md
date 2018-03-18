@@ -14,9 +14,9 @@
 
 ## 設計
 
-- [画面定義書](https://github.com/changemood/ralphs/wiki/%E7%94%BB%E9%9D%A2%E5%AE%9A%E7%BE%A9%E6%9B%B8)
-
 - [機能一覧](https://github.com/changemood/ralphs/wiki/%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7#1-%E3%83%A1%E3%82%A4%E3%83%B3%E6%A9%9F%E8%83%BD)
+
+- [画面定義書](https://github.com/changemood/ralphs/wiki/%E7%94%BB%E9%9D%A2%E5%AE%9A%E7%BE%A9%E6%9B%B8)
 
 ## 開発
 
