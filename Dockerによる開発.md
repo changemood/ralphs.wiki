@@ -22,3 +22,6 @@
 
 - イメージを全て削除したいとき\
 `$docker images -aq | xargs docker rmi`
+
+- ほげ\
+`$rm -rf tmp/pids/`
