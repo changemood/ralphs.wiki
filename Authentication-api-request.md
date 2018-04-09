@@ -46,23 +46,25 @@ params
 ```
 
 ## reset password
-PATCH `/api/v1/users/password`  
+PATCH `/api/v1/users/password`
 params
 ```
 {
     "user": {
         "reset_password_token": "[FILTERED]",
-        "password"=>"[FILTERED]",
-        "password_confirmation"=>"[FILTERED]"
+        "password": "[FILTERED]",
+        "password_confirmation": "[FILTERED]"
     }
 }
 ```
 
-## Request confirmation email again
-POST `/api/v1/users/confirm`  
+## Request reset password email
+POST `/api/v1/users/password`
 params
 ```
 {
-    "confirmation_token": "token"
+    "user": {
+        "email"
+    }
 }
 ```
