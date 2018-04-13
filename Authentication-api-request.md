@@ -68,3 +68,10 @@ params
     }
 }
 ```
+
+##Oauth
+##Google
+POST `/api/v1/users/google`
+params
+`{access_token: xxxxxxxxxxxxxxxx}`
+you will get access_token from google when user try to sign in with google on client side
